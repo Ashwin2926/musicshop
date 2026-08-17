@@ -1,4 +1,4 @@
-# Cadence — Music Instruments Shop (Zimbabwe)
+# Ashwin Shop — Music Instruments Shop (Zimbabwe)
 
 A high-end, fully responsive storefront concept for an online musical
 instruments retailer delivering nationwide across Zimbabwe in 5–7 business

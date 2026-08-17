@@ -43,7 +43,7 @@ export function Navbar() {
               <Music2 size={16} />
             </span>
             <span className="font-display text-xl tracking-wide text-cream">
-              Cadence
+              Ashwin Shop
             </span>
           </Link>
 

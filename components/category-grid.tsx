@@ -45,20 +45,27 @@ export function CategoryGrid() {
           >
             <Link
               href={`/shop?category=${cat.slug}`}
-              className="group relative flex h-full min-h-[190px] flex-col justify-end overflow-hidden rounded-xl2 border border-ink-700/60"
+              className="group relative flex h-full min-h-[190px] flex-col justify-end overflow-hidden rounded-xl2 border border-ink-700/60 transition duration-300 hover:border-gold-500/40"
             >
               <Image
                 src={`${cat.image}?w=900&q=80&auto=format&fit=crop`}
                 alt={cat.name}
                 fill
                 sizes="(min-width: 1024px) 30vw, 50vw"
-                className="object-cover transition duration-700 group-hover:scale-110"
+                className="object-cover transition duration-700 ease-out group-hover:scale-110 group-hover:brightness-110"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-ink-950/95 via-ink-950/30 to-transparent" />
+              <span className="absolute right-5 top-5 font-display text-xs text-cream/50 transition group-hover:text-gold-300">
+                {String(i + 1).padStart(2, "0")}
+              </span>
               <div className="relative p-5">
                 <p className="font-display text-lg text-cream">{cat.name}</p>
-                <p className="mt-1 text-xs text-ink-300">
+                <p className="mt-1 flex items-center gap-1.5 text-xs text-ink-300">
                   {cat.count} products
+                  <ArrowUpRight
+                    size={12}
+                    className="translate-x-0 text-gold-400 opacity-0 transition group-hover:translate-x-0.5 group-hover:opacity-100"
+                  />
                 </p>
               </div>
             </Link>

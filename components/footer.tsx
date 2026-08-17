@@ -12,7 +12,7 @@ export function Footer() {
               <span className="flex h-9 w-9 items-center justify-center rounded-full border border-gold-500/40 bg-gold-500/10 text-gold-400">
                 <Music2 size={16} />
               </span>
-              <span className="font-display text-xl text-cream">Cadence</span>
+              <span className="font-display text-xl text-cream">Ashwin Shop</span>
             </Link>
             <p className="mt-4 max-w-xs text-sm leading-relaxed text-ink-400">
               Premium instruments and studio gear, curated for Zimbabwean
@@ -61,7 +61,7 @@ export function Footer() {
             <ul className="mt-5 flex flex-col gap-3">
               <li>
                 <Link href="/about" className="text-sm text-ink-300 transition hover:text-gold-300">
-                  About Cadence
+                  About Ashwin Shop
                 </Link>
               </li>
               <li>
@@ -97,14 +97,14 @@ export function Footer() {
               </li>
               <li className="flex items-center gap-2.5">
                 <Mail size={15} className="shrink-0 text-gold-400" />
-                hello@cadence.co.zw
+                hello@ashwinshop.co.zw
               </li>
             </ul>
           </div>
         </div>
 
         <div className="mt-14 flex flex-col items-center justify-between gap-4 border-t border-ink-700/60 pt-8 text-xs text-ink-500 sm:flex-row">
-          <p>© {new Date().getFullYear()} Cadence Music Co. All rights reserved.</p>
+          <p>© {new Date().getFullYear()} Ashwin Shop. All rights reserved.</p>
           <div className="flex items-center gap-4">
             <span>Visa</span>
             <span>Mastercard</span>

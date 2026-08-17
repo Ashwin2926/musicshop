@@ -7,7 +7,7 @@ import { SectionHeading } from "@/components/section-heading";
 export const metadata: Metadata = {
   title: "About Us",
   description:
-    "Cadence is Zimbabwe's home for premium musical instruments — curated gear, honest advice, and nationwide delivery in 5–7 business days.",
+    "Ashwin Shop is Zimbabwe's home for premium musical instruments — curated gear, honest advice, and nationwide delivery in 5–7 business days.",
 };
 
 const cities = [
@@ -63,7 +63,7 @@ export default function AboutPage() {
             Sound is a craft. We&apos;re here to help you build yours.
           </h1>
           <p className="mx-auto mt-6 max-w-xl text-ink-300">
-            Cadence started in Harare with a simple idea — Zimbabwean
+            Ashwin Shop started in Harare with a simple idea — Zimbabwean
             musicians deserve the same access to quality instruments as
             anywhere else in the world, without the wait or the guesswork.
           </p>

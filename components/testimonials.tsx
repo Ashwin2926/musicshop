@@ -26,11 +26,11 @@ export function Testimonials() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "-60px" }}
               transition={{ duration: 0.45, delay: i * 0.1 }}
-              className="flex flex-col rounded-xl2 border border-ink-700/60 bg-ink-900/60 p-7"
+              className="flex flex-col rounded-xl2 border border-ink-700/60 bg-ink-900/60 p-8 transition duration-300 hover:border-gold-500/30 hover:bg-ink-900/80"
             >
               <Quote className="text-gold-500/40" size={28} />
-              <p className="mt-4 flex-1 text-sm leading-relaxed text-ink-200">
-                “{t.quote}”
+              <p className="mt-4 flex-1 font-display text-lg leading-relaxed text-ink-100">
+                {t.quote}
               </p>
               <div className="mt-6 flex items-center gap-3">
                 <div className="relative h-11 w-11 overflow-hidden rounded-full">

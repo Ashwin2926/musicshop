@@ -6,7 +6,7 @@ import { ContactForm } from "@/components/contact-form";
 export const metadata: Metadata = {
   title: "Contact Us",
   description:
-    "Get in touch with the Cadence team — questions about instruments, orders or delivery across Zimbabwe.",
+    "Get in touch with the Ashwin Shop team — questions about instruments, orders or delivery across Zimbabwe.",
 };
 
 export default function ContactPage() {
@@ -43,7 +43,7 @@ export default function ContactPage() {
               <Mail size={18} className="mt-0.5 shrink-0 text-gold-400" />
               <div>
                 <p className="text-sm font-medium text-cream">Email</p>
-                <p className="mt-1 text-sm text-ink-400">hello@cadence.co.zw</p>
+                <p className="mt-1 text-sm text-ink-400">hello@ashwinshop.co.zw</p>
               </div>
             </div>
             <div className="mt-5 flex items-start gap-3">
@@ -69,7 +69,7 @@ export default function ContactPage() {
 
           <div className="overflow-hidden rounded-xl2 border border-ink-700/60">
             <iframe
-              title="Cadence showroom location in Harare"
+              title="Ashwin Shop showroom location in Harare"
               src="https://maps.google.com/maps?q=Harare%2C%20Zimbabwe&t=&z=13&ie=UTF8&iwloc=&output=embed"
               className="h-64 w-full grayscale invert-[92%]"
               loading="lazy"

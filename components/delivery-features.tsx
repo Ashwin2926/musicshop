@@ -35,7 +35,7 @@ export function DeliveryFeatures() {
   return (
     <section id="delivery" className="container py-24">
       <SectionHeading
-        eyebrow="Why Cadence"
+        eyebrow="Why Ashwin Shop"
         title="Delivered with care, anywhere in Zimbabwe"
         align="center"
         className="mx-auto"

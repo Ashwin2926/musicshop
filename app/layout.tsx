@@ -19,8 +19,8 @@ const sans = Manrope({
 
 export const metadata: Metadata = {
   title: {
-    default: "Cadence — Premium Musical Instruments, Delivered in Zimbabwe",
-    template: "%s | Cadence",
+    default: "Ashwin Shop — Premium Musical Instruments, Delivered in Zimbabwe",
+    template: "%s | Ashwin Shop",
   },
   description:
     "Shop guitars, pianos, drums, DJ gear and studio equipment online. Nationwide delivery across Zimbabwe in 5–7 business days.",
