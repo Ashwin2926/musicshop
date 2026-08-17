@@ -60,7 +60,7 @@ export default function AboutPage() {
             Our Story
           </span>
           <h1 className="mx-auto mt-6 max-w-2xl text-balance font-display text-4xl text-cream sm:text-5xl">
-            Sound is a craft. We're here to help you build yours.
+            Sound is a craft. We&apos;re here to help you build yours.
           </h1>
           <p className="mx-auto mt-6 max-w-xl text-ink-300">
             Cadence started in Harare with a simple idea — Zimbabwean
@@ -93,8 +93,8 @@ export default function AboutPage() {
               musicians worldwide, and shipped to every corner of Zimbabwe.
             </p>
             <p className="mt-4 leading-relaxed text-ink-300">
-              We still test everything we sell. If it wouldn't sit in our own
-              rehearsal room, it doesn't make the catalogue.
+              We still test everything we sell. If it wouldn&apos;t sit in our own
+              rehearsal room, it doesn&apos;t make the catalogue.
             </p>
             <Link
               href="/shop"
